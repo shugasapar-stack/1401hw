@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sunnyside Agency</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@600&family=Fraunces:wght@700;900&display=swap" rel="stylesheet">
+  <style>
+    body{font-family:'Barlow',sans-serif}
+    h1,h2,h3{font-family:'Fraunces',serif}
+  </style>
+</head>
+<body class="text-[#23303e]">
+<header class="bg-[url('./images/desktop/image-header.jpg')] bg-cover bg-center h-screen relative">
+  <nav class="flex items-center justify-between px-6 md:px-10 py-8">
+    <img src="./images/logo.svg" alt="logo">
+    <input type="checkbox" id="menu" class="peer hidden">
+    <label for="menu" class="md:hidden cursor-pointer"><img src="./images/icon-hamburger.svg"></label>
+    <ul class="absolute md:static top-24 left-1/2 -translate-x-1/2 md:translate-x-0 bg-white md:bg-transparent w-[90%] md:w-auto text-center md:text-left py-8 md:py-0 flex flex-col md:flex-row gap-6 md:gap-10 opacity-0 pointer-events-none peer-checked:opacity-100 peer-checked:pointer-events-auto md:opacity-100 md:pointer-events-auto">
+      <li><a href="#" class="text-gray-500 md:text-white">About</a></li>
+      <li><a href="#" class="text-gray-500 md:text-white">Services</a></li>
+      <li><a href="#" class="text-gray-500 md:text-white">Projects</a></li>
+      <li><a href="#" class="bg-yellow-400 md:bg-white text-black px-6 py-3 rounded-full uppercase font-bold">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="flex flex-col items-center justify-center h-full text-white text-center gap-10">
+    <h1 class="text-4xl md:text-6xl uppercase tracking-[0.3em] mb-[200px]">We are creatives</h1>
+    <img src="./images/icon-arrow-down.svg">
+  </div>
+</header>
+<section class="grid md:grid-cols-2">
+  <div class="flex flex-col justify-center px-8 md:px-24 py-20 gap-8">
+    <h2 class="text-3xl md:text-4xl font-black">Transform your brand</h2>
+    <p class="text-gray-500 leading-7">We are a full-service creative agency specializing in helping brands grow fast.</p>
+    <a href="#" class="uppercase font-black relative w-fit">Learn more
+      <span class="absolute left-0 bottom-0 w-full h-2 bg-yellow-300 -z-10"></span>
+    </a>
+  </div>
+  <img src="./images/desktop/image-transform.jpg" class="w-full h-full object-cover">
+</section>
+<section class="grid md:grid-cols-2">
+  <img src="./images/desktop/image-stand-out.jpg" class="w-full h-full object-cover">
+  <div class="flex flex-col justify-center px-8 md:px-24 py-20 gap-8">
+    <h2 class="text-3xl md:text-4xl font-black">Stand out to the right audience</h2>
+    <p class="text-gray-500 leading-7">Using a collaborative formula of designers, researchers, photographers.</p>
+    <a href="#" class="uppercase font-black relative w-fit">Learn more
+      <span class="absolute left-0 bottom-0 w-full h-2 bg-red-300 -z-10"></span>
+    </a>
+  </div>
+</section>
+<section class="grid md:grid-cols-2 text-center">
+  <div class="bg-[url('./images/desktop/image-graphic-design.jpg')] bg-cover bg-center h-[600px] flex items-end">
+    <div class="p-10 text-[#25564b]">
+      <h3 class="text-2xl font-black mb-4">Graphic Design</h3>
+      <p>Great design makes you memorable.</p>
+    </div>
+  </div>
+  <div class="bg-[url('./images/desktop/image-photography.jpg')] bg-cover bg-center h-[600px] flex items-end">
+    <div class="p-10 text-[#19536b]">
+      <h3 class="text-2xl font-black mb-4">Photography</h3>
+      <p>Increase your credibility by getting stunning photos.</p>
+    </div>
+  </div>
+</section>
+<section class="py-24 text-center">
+  <h2 class="uppercase tracking-[0.3em] text-gray-400 mb-16">Client testimonials</h2>
+  <div class="grid md:grid-cols-3 gap-12 px-8 md:px-24">
+    <div class="flex flex-col items-center gap-8">
+      <img src="./images/image-emily.jpg" class="rounded-full w-16">
+      <p class="text-gray-500">We put our trust in Sunnyside and they delivered.</p>
+      <div><h4 class="font-black">Emily R.</h4><p class="text-gray-400 text-sm">Marketing Director</p></div>
+    </div>
+    <div class="flex flex-col items-center gap-8">
+      <img src="./images/image-thomas.jpg" class="rounded-full w-16">
+      <p class="text-gray-500">Sunnyside’s enthusiasm coupled with expertise.</p>
+      <div><h4 class="font-black">Thomas S.</h4><p class="text-gray-400 text-sm">COO</p></div>
+    </div>
+    <div class="flex flex-col items-center gap-8">
+      <img src="./images/image-jennie.jpg" class="rounded-full w-16">
+      <p class="text-gray-500">Incredible end result! Our sales increased.</p>
+      <div><h4 class="font-black">Jennie F.</h4><p class="text-gray-400 text-sm">Business Owner</p></div>
+    </div>
+  </div>
+</section>
+<section class="grid grid-cols-2 md:grid-cols-4">
+  <img src="images/desktop/image-gallery-milkbottles.jpg">
+  <img src="images/desktop/image-gallery-orange.jpg">
+  <img src="images/desktop/image-gallery-cone.jpg">
+  <img src="images/desktop/image-gallery-sugarcubes.jpg">
+</section>
+<footer class="bg-[#90d4c6] py-16 text-center">
+  <img src="images/logo.svg" class="mx-auto mb-10">
+  <ul class="flex justify-center gap-10 text-[#25564b] mb-10">
+    <li><a href="#">About</a></li>
+    <li><a href="#">Services</a></li>
+    <li><a href="#">Projectst</a></li>
+  </ul>
+  <div class="flex justify-center gap-6">
+    <img src="images/icon-facebook.svg">
+    <img src="images/icon-instagram.svg">
+    <img src="images/icon-twitter.svg">
+    <img src="images/icon-pinterest.svg">
+  </div>
+</footer>
+</footer>
+</body>
+</html>
